@@ -8,7 +8,7 @@ O **BioBot** é uma plataforma digital criada para integrar, documentar e dar vi
 ---
 
 ## Guia de Repositórios
-Explore o nosso código-fonte através dos repositórios abaixo. Cada núcleo do sistema possui o seu próprio manual de instalação, scripts e diretório de esquemas (`/docs`) para facilitar a navegação.
+Explore o nosso código-fonte através dos repositórios abaixo. Cada núcleo do sistema possui o seu próprio manual de instalação, scripts e diretório de esquemas para facilitar a navegação.
 
 * 🔗 **Frontend: https://github.com/robotica-caragua/robotica-frontend**
   * Aplicação responsável por toda a experiência do usuário, roteamento e consumo de dados. Construída com **Next.js, React e Tailwind CSS**.
